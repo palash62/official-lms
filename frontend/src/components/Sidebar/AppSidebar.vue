@@ -138,6 +138,7 @@
 							@click="redirectToWebsite()"
 						/>
 					</Tooltip>
+					<!-- Help (commented out)
 					<Tooltip v-if="showOnboarding" :text="__('Help')">
 						<CircleHelp
 							class="size-4 stroke-1.5 text-ink-gray-7 cursor-pointer"
@@ -149,6 +150,7 @@
 							"
 						/>
 					</Tooltip>
+					-->
 				</div>
 				<Tooltip
 					:text="
